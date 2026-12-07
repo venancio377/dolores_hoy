@@ -100,46 +100,6 @@ flutter test test/cliente_seguro_test.dart
 
 ![Fase 2 en verde](capturas/fases/fase_02_verde.png)
 
-### Ronda 3. API 1: Clima (Open-Meteo)
-
-**Código:** `lib/dominio/modelos.dart`, `lib/datos/servicios.dart`
-
-**Pruebas:** `test/servicios_test.dart`
-
-```bash
-flutter test test/servicios_test.dart
-```
-
-### Ronda 4. API 2: Tipo de cambio (Frankfurter)
-
-**Código:** `lib/dominio/modelos.dart`, `lib/datos/servicios.dart`
-
-**Pruebas:** `test/servicios_test.dart`
-
-```bash
-flutter test test/servicios_test.dart
-```
-
-### Ronda 5. API 3: Días festivos (Nager.Date)
-
-**Código:** `lib/dominio/modelos.dart`, `lib/datos/servicios.dart`
-
-**Pruebas:** `test/servicios_test.dart`
-
-```bash
-flutter test test/servicios_test.dart
-```
-
-### Ronda 6. API 4: Wikipedia y la entrada del usuario
-
-**Código:** `lib/dominio/modelos.dart`, `lib/datos/servicios.dart`
-
-**Pruebas:** `test/servicios_test.dart`
-
-```bash
-flutter test test/servicios_test.dart
-```
-
 ### Ronda 7. API 5: NASA y el manejo seguro de claves
 
 **Código:** `lib/datos/config_claves.dart`, `lib/dominio/modelos.dart`, `lib/datos/servicios.dart`
@@ -179,12 +139,6 @@ flutter test test/tablero_viewmodel_test.dart
 🟢 **Verde** (con el código de la ronda la prueba pasa)
 
 ![Fase 8 en verde](capturas/fases/fase_08_verde.png)
-
-### Ronda 9. La pantalla y la prueba final
-
-**Código:** `lib/presentacion/pantalla_tablero.dart`, `lib/main.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
 
 ### Suite completa en verde
 
